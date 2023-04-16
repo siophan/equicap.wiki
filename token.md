@@ -17,7 +17,7 @@
 {
     "code": 200,
     "msg": "success",
-    "data": "de856c672fbf6d33c781f93d8aba27cd47a6"
+    "data": "de856c672fbf6d33c781f93d8aba27cd47a6" // token
 }
 
 ````
