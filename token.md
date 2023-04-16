@@ -1,4 +1,4 @@
-- 功能介绍：首页
+- 功能介绍：获取token
 - 测试地址：http://dev.equicap.com/api/token
 - 线上地址：http://api.equicap.com/api/token
 
