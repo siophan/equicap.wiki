@@ -3,7 +3,11 @@
 - 线上地址：http://api.equicap.com/api/warehouses
 
 - 请求方式：POST
-- 请求参数：无
+- 请求参数：
+Header
+| 名称 |	类型|	必填|	示例值|	参数说明|
+| ----- | ----- | ----- | ----- | -----  | 
+| token | string | 是 | - | access token  |  
 
 - 返回示例：
 正确返回示例
