@@ -17,7 +17,10 @@
 {
     "code": 200,
     "msg": "success",
-    "data": "de856c672fbf6d33c781f93d8aba27cd47a6" // token
+    "data": {
+        "token": "d0f5c257c36ba648091f4aab727b58bf03d86f13", //access token
+        "expiration_time": "2023-04-18 10:53:43" //过期时间
+    }
 }
 
 ````
